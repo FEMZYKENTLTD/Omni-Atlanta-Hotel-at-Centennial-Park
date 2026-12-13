@@ -39,8 +39,9 @@ export const hotel = {
   directionsUrl:
     'https://www.google.com/maps/dir/?api=1&destination=Omni+Atlanta+Hotel+at+Centennial+Park%2C+190+Marietta+St+NW%2C+Atlanta%2C+GA+30303',
   mapUrl:
-    'https://www.google.com/maps/place/Omni+Atlanta+Hotel+at+Centennial+Park/@33.758305,-84.3942581,17z',
-  coordinates: { lat: 33.758305, lng: -84.3942581 },
+    'https://www.google.com/maps/place/Omni+Atlanta+Hotel+at+Centennial+Park/@33.757912,-84.3950274,17z',
+  /** Resolved from the supplied listing; single source for every map link. */
+  coordinates: { lat: 33.757912, lng: -84.3950274 },
   checkIn: '4:00 PM',
   checkOut: '11:00 AM',
   guestRooms: '1,035 guest rooms and 32 suites',

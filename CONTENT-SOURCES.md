@@ -20,6 +20,7 @@ noted below.
 | Brand | Omni Hotels & Resorts | Maps listing + property site |
 | Address | 190 Marietta St NW, Atlanta, GA 30303 | Maps listing |
 | Plus code | QJ53+5X Atlanta, Georgia | Maps listing |
+| Coordinates | 33.757912, -84.3950274 | Maps listing (resolved from the supplied short link) |
 | Telephone | (404) 659-0000 | Maps listing + property site |
 | Website | omnihotels.com/hotels/atlanta-centennial-park | Maps listing |
 | Check-in | 4:00 PM | Maps listing + property site |
