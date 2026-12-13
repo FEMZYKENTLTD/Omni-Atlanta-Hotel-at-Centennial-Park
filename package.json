@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build && node scripts/postbuild.mjs",
-    "build:web": "cross-env BASE_PATH=/ tsc -b && cross-env BASE_PATH=/ vite build && node scripts/postbuild.mjs",
+    "build:web": "cross-env BASE_PATH=/ SITE_ORIGIN=https://omni-atlanta-centennial-park-kerifem.vercel.app tsc -b && cross-env BASE_PATH=/ vite build && cross-env BASE_PATH=/ SITE_ORIGIN=https://omni-atlanta-centennial-park-kerifem.vercel.app node scripts/postbuild.mjs",
     "preview": "vite preview",
     "typecheck": "tsc -b --noEmit",
     "lint": "eslint .",

@@ -8,8 +8,17 @@ type Meta = {
 }
 
 const SITE_NAME = 'Omni Atlanta Hotel at Centennial Park'
-const ORIGIN = 'https://femzykentltd.github.io'
-const BASE = '/Omni-Atlanta-Hotel-at-Centennial-Park'
+
+/**
+ * Canonical URLs must match the host actually serving the page. This project
+ * ships to GitHub Pages (sub-path) and to Netlify/Vercel (root), so the origin
+ * and base path are read from the live document instead of being hardcoded.
+ */
+function siteRoot() {
+  if (typeof window === 'undefined') return 'https://femzykentltd.github.io/Omni-Atlanta-Hotel-at-Centennial-Park'
+  const base = import.meta.env.BASE_URL.replace(/\/$/, '')
+  return `${window.location.origin}${base}`
+}
 
 function upsertMeta(selector: string, attr: 'name' | 'property', key: string, content: string) {
   let tag = document.head.querySelector<HTMLMetaElement>(selector)
@@ -37,7 +46,7 @@ export function usePageMeta({ title, description }: Meta) {
 
   useEffect(() => {
     const fullTitle = pathname === '/' ? title : `${title} | ${SITE_NAME}`
-    const canonical = `${ORIGIN}${BASE}${pathname === '/' ? '/' : pathname}`
+    const canonical = `${siteRoot()}${pathname === '/' ? '/' : pathname}`
 
     document.title = fullTitle
     upsertMeta('meta[name="description"]', 'name', 'description', description)
