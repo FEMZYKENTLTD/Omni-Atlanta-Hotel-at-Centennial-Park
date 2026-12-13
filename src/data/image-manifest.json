@@ -1,0 +1,320 @@
+[
+  {
+    "name": "exterior-daylight",
+    "credit": "Omni Hotels & Resorts / property gallery",
+    "sourceWidth": 845,
+    "variants": [
+      {
+        "width": 845,
+        "height": 667,
+        "bytes": 158852,
+        "file": "exterior-daylight-845.webp"
+      }
+    ]
+  },
+  {
+    "name": "exterior-park-sunset",
+    "credit": "Business Travel News listing gallery",
+    "sourceWidth": 750,
+    "variants": [
+      {
+        "width": 750,
+        "height": 420,
+        "bytes": 79638,
+        "file": "exterior-park-sunset-750.webp"
+      }
+    ]
+  },
+  {
+    "name": "exterior-tower",
+    "credit": "Travel Weekly listing gallery",
+    "sourceWidth": 656,
+    "variants": [
+      {
+        "width": 656,
+        "height": 390,
+        "bytes": 74664,
+        "file": "exterior-tower-656.webp"
+      }
+    ]
+  },
+  {
+    "name": "guestroom-king-atrium",
+    "credit": "Property booking gallery",
+    "sourceWidth": 960,
+    "variants": [
+      {
+        "width": 960,
+        "height": 668,
+        "bytes": 46522,
+        "file": "guestroom-king-atrium-960.webp"
+      }
+    ]
+  },
+  {
+    "name": "guestroom-double-ferris",
+    "credit": "Omni Hotels & Resorts",
+    "sourceWidth": 1170,
+    "variants": [
+      {
+        "width": 1170,
+        "height": 660,
+        "bytes": 75710,
+        "file": "guestroom-double-ferris-1170.webp"
+      }
+    ]
+  },
+  {
+    "name": "guestroom-king-balcony",
+    "credit": "Discover Atlanta listing gallery",
+    "sourceWidth": 1000,
+    "variants": [
+      {
+        "width": 1000,
+        "height": 724,
+        "bytes": 63264,
+        "file": "guestroom-king-balcony-1000.webp"
+      }
+    ]
+  },
+  {
+    "name": "lobby-compass",
+    "credit": "Teneo Hospitality Group property gallery",
+    "sourceWidth": 845,
+    "variants": [
+      {
+        "width": 843,
+        "height": 665,
+        "bytes": 41708,
+        "file": "lobby-compass-843.webp"
+      }
+    ]
+  },
+  {
+    "name": "lobby-wide",
+    "credit": "Teneo Hospitality Group property gallery",
+    "sourceWidth": 1500,
+    "variants": [
+      {
+        "width": 1500,
+        "height": 631,
+        "bytes": 84926,
+        "file": "lobby-wide-1500.webp"
+      }
+    ]
+  },
+  {
+    "name": "lobby-lounge",
+    "credit": "Omni Hotels & Resorts",
+    "sourceWidth": 1170,
+    "variants": [
+      {
+        "width": 1169,
+        "height": 659,
+        "bytes": 125180,
+        "file": "lobby-lounge-1169.webp"
+      }
+    ]
+  },
+  {
+    "name": "fitness-center",
+    "credit": "Omni Hotels & Resorts wellness gallery",
+    "sourceWidth": 1170,
+    "variants": [
+      {
+        "width": 1170,
+        "height": 660,
+        "bytes": 94392,
+        "file": "fitness-center-1170.webp"
+      }
+    ]
+  },
+  {
+    "name": "grand-ballroom",
+    "credit": "Omni Hotels & Resorts meetings gallery",
+    "sourceWidth": 1170,
+    "variants": [
+      {
+        "width": 1170,
+        "height": 660,
+        "bytes": 100184,
+        "file": "grand-ballroom-1170.webp"
+      }
+    ]
+  },
+  {
+    "name": "ballroom-rounds",
+    "credit": "Omni Hotels & Resorts meetings gallery",
+    "sourceWidth": 720,
+    "variants": [
+      {
+        "width": 720,
+        "height": 406,
+        "bytes": 64320,
+        "file": "ballroom-rounds-720.webp"
+      }
+    ]
+  },
+  {
+    "name": "meeting-room",
+    "credit": "Omni Hotels & Resorts meetings gallery",
+    "sourceWidth": 1170,
+    "variants": [
+      {
+        "width": 1170,
+        "height": 660,
+        "bytes": 131996,
+        "file": "meeting-room-1170.webp"
+      }
+    ]
+  },
+  {
+    "name": "atrium",
+    "credit": "Omni Hotels & Resorts weddings gallery",
+    "sourceWidth": 1170,
+    "variants": [
+      {
+        "width": 800,
+        "height": 451,
+        "bytes": 78974,
+        "file": "atrium-800.webp"
+      }
+    ]
+  },
+  {
+    "name": "top-draft",
+    "credit": "ArtVue Glass / Top Draft project",
+    "sourceWidth": 1170,
+    "variants": [
+      {
+        "width": 1170,
+        "height": 660,
+        "bytes": 145508,
+        "file": "top-draft-1170.webp"
+      }
+    ]
+  },
+  {
+    "name": "centennial-grounds",
+    "credit": "Omni Hotels & Resorts dining gallery",
+    "sourceWidth": 1170,
+    "variants": [
+      {
+        "width": 1169,
+        "height": 659,
+        "bytes": 123962,
+        "file": "centennial-grounds-1169.webp"
+      }
+    ]
+  },
+  {
+    "name": "vues-bar",
+    "credit": "The Incentivist / Omni Hotels & Resorts",
+    "sourceWidth": 1000,
+    "variants": [
+      {
+        "width": 1000,
+        "height": 700,
+        "bytes": 96166,
+        "file": "vues-bar-1000.webp"
+      }
+    ]
+  },
+  {
+    "name": "fountain-of-rings",
+    "credit": "Tripadvisor traveler photograph, Fountain of Rings",
+    "sourceWidth": 2000,
+    "variants": [
+      {
+        "width": 1500,
+        "height": 1001,
+        "bytes": 261686,
+        "file": "fountain-of-rings-1500.webp"
+      }
+    ]
+  },
+  {
+    "name": "exterior-hero",
+    "credit": "Property photography, Omni Atlanta Hotel at Centennial Park",
+    "sourceWidth": 1080,
+    "variants": [
+      {
+        "width": 1080,
+        "height": 700,
+        "bytes": 191022,
+        "file": "exterior-hero-1080.webp"
+      }
+    ]
+  },
+  {
+    "name": "pool-deck",
+    "credit": "Tripadvisor traveler photograph, pool deck",
+    "sourceWidth": 2250,
+    "variants": [
+      {
+        "width": 1500,
+        "height": 1000,
+        "bytes": 114494,
+        "file": "pool-deck-1500.webp"
+      },
+      {
+        "width": 900,
+        "height": 600,
+        "bytes": 50960,
+        "file": "pool-deck-900.webp"
+      }
+    ]
+  },
+  {
+    "name": "top-draft-terrace",
+    "credit": "ResortPass property gallery, Top Draft terrace",
+    "sourceWidth": 560,
+    "variants": [
+      {
+        "width": 560,
+        "height": 373,
+        "bytes": 46408,
+        "file": "top-draft-terrace-560.webp"
+      }
+    ]
+  },
+  {
+    "name": "terrace-banquet",
+    "credit": "Omni Hotels & Resorts weddings gallery, Atrium Terrace",
+    "sourceWidth": 1170,
+    "variants": [
+      {
+        "width": 1170,
+        "height": 660,
+        "bytes": 142904,
+        "file": "terrace-banquet-1170.webp"
+      }
+    ]
+  },
+  {
+    "name": "ballroom-theatre",
+    "credit": "Omni Hotels & Resorts weddings gallery, Grand Ballroom",
+    "sourceWidth": 1170,
+    "variants": [
+      {
+        "width": 1170,
+        "height": 660,
+        "bytes": 102152,
+        "file": "ballroom-theatre-1170.webp"
+      }
+    ]
+  },
+  {
+    "name": "new-south-kitchen",
+    "credit": "OpenTable guest photograph, New South Kitchen",
+    "sourceWidth": 500,
+    "variants": [
+      {
+        "width": 500,
+        "height": 281,
+        "bytes": 29492,
+        "file": "new-south-kitchen-500.webp"
+      }
+    ]
+  }
+]
