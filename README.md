@@ -11,6 +11,9 @@ designed and built as a **proposed** digital product by
 
 ---
 
+**Live preview:** <https://omni-atlanta-centennial-park-kerifem.vercel.app>  
+**Repository:** <https://github.com/FEMZYKENTLTD/Omni-Atlanta-Hotel-at-Centennial-Park>
+
 ## What this is
 
 A static, front-end-only React application that presents the hotel's verified offering — its
@@ -26,7 +29,7 @@ ink-blue curtain wall, brass, and the compass rosette inlaid in the lobby floor.
 | **Telephone** | (404) 659-0000 |
 | **Group sales** | (404) 818-4320 · ATLCNNleads@omnihotels.com |
 | **Stack** | React 19 · TypeScript · Vite 7 · Tailwind CSS 4 |
-| **Hosting** | GitHub Pages (primary) · Netlify (backup) · Vercel (optional) |
+| **Hosting** | Vercel (live) · GitHub Pages (workflow ready) · Netlify (backup) |
 | **Backend** | None. No database, auth, payments or API keys. |
 
 ## Pages

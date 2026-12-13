@@ -1,17 +1,32 @@
 # Deployment guide
 
-Three static hosts are configured. **GitHub Pages** is the primary target;
-**Netlify** is a drop-in backup; **Vercel** is optional.
+## Current live deployment
+
+| Host | Status | URL |
+|---|---|---|
+| **Vercel** | **Live, production** | <https://omni-atlanta-centennial-park-kerifem.vercel.app> |
+| GitHub Pages | Workflow builds green; deploy blocked on a repo setting | see §1 |
+| Netlify | Config ready, not connected | — |
+
+`npm run build:web` bakes the Vercel origin into `sitemap.xml` and `robots.txt`.
+Client-side canonical tags derive from `window.location`, so each host emits its own
+correct canonical URL without a rebuild.
 
 Nothing here creates accounts, buys domains, installs paid services or stores credentials.
 
 ---
 
-## 1. GitHub Pages — primary
+## 1. GitHub Pages — requires one manual setting
 
 ### Automatic (recommended)
 
 The repository ships `.github/workflows/deploy-pages.yml`.
+
+> **Status:** the workflow's `build` job (type check, lint, build, artifact upload)
+> passes. The `deploy` job fails with
+> `Failed to create deployment (status: 404) … Ensure GitHub Pages has been enabled`.
+> The automation token carries `contents: write` but not repository **admin**, so Pages
+> cannot be switched on programmatically. Enabling it is a one-time human step.
 
 1. Open **Settings → Pages** in the repository.
 2. Under **Build and deployment → Source**, choose **GitHub Actions**.
